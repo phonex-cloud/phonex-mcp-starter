@@ -1,0 +1,16 @@
+{
+  "server": {
+    "name": "phonex-mcp",
+    "endpoint": "https://phonex.cloud/mcp",
+    "transport": "streamable-http",
+    "protocolVersion": "2025-03-26",
+    "headers": {
+      "Authorization": "Bearer px_vm_YOUR_TOKEN",
+      "Content-Type": "application/json"
+    }
+  },
+  "resources": [
+    "phonex://fleet",
+    "phonex://vms/vm_demo_01/state"
+  ]
+}

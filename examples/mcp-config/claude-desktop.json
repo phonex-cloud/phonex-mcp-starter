@@ -1,0 +1,11 @@
+{
+  "mcpServers": {
+    "phonex": {
+      "url": "https://phonex.cloud/mcp",
+      "transport": "streamable-http",
+      "headers": {
+        "Authorization": "Bearer px_vm_YOUR_TOKEN"
+      }
+    }
+  }
+}

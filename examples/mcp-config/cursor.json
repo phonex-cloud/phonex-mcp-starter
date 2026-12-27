@@ -1,0 +1,10 @@
+{
+  "mcpServers": {
+    "phonex": {
+      "url": "https://phonex.cloud/mcp",
+      "headers": {
+        "Authorization": "Bearer px_vm_YOUR_TOKEN"
+      }
+    }
+  }
+}

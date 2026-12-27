@@ -1,0 +1,22 @@
+# Environment & secrets
+.env
+.env.*
+*.token
+*.key
+*.pem
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+
+# Artifacts & screenshots
+artifacts/
+*.jpg
+*.jpeg
+*.png
+*.webp
+*.har
+
+# OS metadata
+.DS_Store

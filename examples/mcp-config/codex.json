@@ -1,0 +1,9 @@
+{
+  "mcp_servers": {
+    "phonex": {
+      "transport": "http",
+      "url": "https://phonex.cloud/mcp",
+      "bearer_token_env_var": "PHONEX_TOKEN"
+    }
+  }
+}
